@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>藤原 龍のプロフィール</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      margin: 0;
+      padding-top: 50px;
+      /* 背景を綺麗なグラデーションに */
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      color: #333;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.95);
+      max-width: 350px;
+      margin: auto;
+      padding: 30px 20px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h1 { margin-bottom: 5px; color: #444; }
+    .birthday { color: #888; margin-bottom: 30px; }
+
+    .sns a {
+      display: block;
+      margin: 12px 0;
+      padding: 12px;
+      background: #007acc;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 50px; /* 角を丸くしてボタン風に */
+      transition: transform 0.2s;
+    }
+
+    /* ボタンを触った時に少し大きくする */
+    .sns a:hover {
+      transform: scale(1.05);
+      background: #005fa3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>藤原 龍</h1>
+    <p class="birthday">🎂 2012/11/12</p>
+
+    <div class="sns">
+      <a href="https://x.com/9cxgjaemzj54170?s=21" target="_blank">𝕏 (Twitter)</a>
+      <a href="https://www.instagram.com/ryu.japan1112?igsh=MWJ6cTVvYmk3a3c3Mg%3D%3D&utm_source=qr" target="_blank" style="background: #E1306C;">Instagram</a>
+      <a href="https://www.tiktok.com/@ryu_japan?_r=1&_t=ZS-92I5JAt0qqu" target="_blank" style="background: #000;">TikTok</a>
+      <a href="https://www.youtube.com/@Ryu.japan1112" target="_blank" style="background: #FF0000;">YouTube</a>
+      <a href="https://www.threads.com/@ryu.jpn1112?igshid=NTc4MTIwNjQ2YQ==" target="_blank" style="background: #444;">Threads</a>
+    </div>
+  </div>
+
+</body>
+</html>
